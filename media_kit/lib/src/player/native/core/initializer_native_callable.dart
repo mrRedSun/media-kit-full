@@ -58,6 +58,8 @@ class InitializerNativeCallable {
 
   /// Disposes [Pointer<mpv_handle>].
   void dispose(Pointer<generated.mpv_handle> ctx) {
+    mpv.mpv_set_wakeup_callback(ctx, nullptr, nullptr);
+
     _locks.remove(ctx.address);
     _eventCallbacks.remove(ctx.address);
     _wakeUpNativeCallables.remove(ctx.address)?.close();
