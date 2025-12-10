@@ -20,12 +20,12 @@ dependencies:
 
   media_kit:
     git:
-      ref: 1.8.0
+      ref: 1.9.0
       url: https://github.com/mrRedSun/media-kit-full.git
       path: media_kit
   media_kit_video:
     git:
-      ref: 1.8.0
+      ref: 1.9.0
       url: https://github.com/mrRedSun/media-kit-full.git
       path: media_kit_video
 
